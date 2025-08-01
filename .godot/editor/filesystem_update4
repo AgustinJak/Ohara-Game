@@ -1,0 +1,14 @@
+res://main.tscn
+res://Scenes/main.tscn
+res://Scenes/jugador.tscn
+res://Scripts/jugador.gd
+res://Scenes/plataforma.tscn
+res://Scenes/moneda.tscn
+res://Scripts/moneda.gd
+res://Scripts/contador_monedas.gd
+res://Scripts/zona_muerte.gd
+res://Scenes/zona_muerte.tscn
+res://Scripts/enemigo.gd
+res://Scenes/enemigo.tscn
+res://Scripts/adm_juego.gd
+res://default_bus_layout.tres

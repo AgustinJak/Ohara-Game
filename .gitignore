@@ -1,0 +1,14 @@
+.import/
+.export/
+.exported/
+.build/
+mono/
+.cache/
+
+*.import
+*.tmp
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db

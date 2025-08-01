@@ -1,0 +1,7 @@
+res://Scenes/main.tscn::8f4b38d113844eec15a39cb1a6012a93::1754027912::res://.godot/exported/133200997/export-2ddd04d543d5858e7f20c9299a8b5096-main.scn
+res://Scenes/jugador.tscn::31070280a59315895a7e927492fcd192::1754027912::res://.godot/exported/133200997/export-b12803a5f656828b1d45f30d8e1b228f-jugador.scn
+res://Scenes/plataforma.tscn::23620577eb14f60b7be5506d43f020c3::1754027912::res://.godot/exported/133200997/export-dbea670f68b3d9bc255f93b9b4d624ee-plataforma.scn
+res://Scenes/moneda.tscn::2a1705cbcdd1f7260127446c4ca7d235::1754027912::res://.godot/exported/133200997/export-93e6506e69918025e98064f75ef0bf4f-moneda.scn
+res://Scenes/enemigo.tscn::201b050378831952c16c82c05a4ffdc2::1754027912::res://.godot/exported/133200997/export-f414f1708781476cdafe7208b74b081c-enemigo.scn
+res://Scenes/zona_muerte.tscn::a017f88b1b113297212b8a2f2714cfbf::1754027912::res://.godot/exported/133200997/export-3f37cd7e16c0e91ce4ba15eb968a6756-zona_muerte.scn
+res://default_bus_layout.tres::4bbd58e9a71de4463bdfb4af88de7d77::1754027440::res://.godot/exported/133200997/export-19246414aa9fb561ced4b8dce477acec-default_bus_layout.res
